@@ -1,5 +1,7 @@
 
-/* GENERAL SETTINGS */
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
 
 * {
     margin: 0;
@@ -13,13 +15,15 @@ html {
 
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    background-color: #D8B4FE;
+    background: #D8B4FE;
     color: #393047;
     line-height: 1.7;
     padding: 25px 5%;
 }
 
-/* HEADER */
+/* =================================
+   2. MAIN HEADER
+================================= */
 
 .main-header {
     text-align: center;
@@ -41,7 +45,9 @@ body {
     font-size: 16px;
 }
 
-/* INTRODUCTION SECTIONS */
+/* =================================
+   3. INTRODUCTION SECTION
+================================= */
 
 .intro-section,
 .why-section {
@@ -65,6 +71,10 @@ body {
     font-size: 16px;
 }
 
+/* =================================
+   4. WHY OPEN SOURCE LIST
+================================= */
+
 .why-section ol {
     padding-left: 25px;
     margin-top: 12px;
@@ -75,15 +85,20 @@ body {
     color: #51475E;
 }
 
-/* EXAMPLES */
+/* =================================
+   5. EXAMPLES SECTION
+================================= */
 
 .examples-section > h1 {
     color: #68458F;
     text-align: center;
     margin: 35px 0 25px;
+    font-size: 29px;
 }
 
-/* CATEGORY ACCORDION */
+/* =================================
+   6. CATEGORY ACCORDION
+================================= */
 
 .category {
     background: #FFFFFF;
@@ -102,13 +117,14 @@ body {
     list-style: none;
     position: relative;
     padding-right: 65px;
+    transition: background 0.3s ease;
 }
 
 .category summary::-webkit-details-marker {
     display: none;
 }
 
-/* PLUS AND MINUS ICON */
+/* PLUS SYMBOL */
 
 .category summary::after {
     content: "+";
@@ -133,7 +149,9 @@ body {
     border-bottom: 1px solid #E8DDF5;
 }
 
-/* SOFTWARE GRID */
+/* =================================
+   7. SOFTWARE CARDS GRID
+================================= */
 
 .software-grid {
     display: grid;
@@ -142,7 +160,9 @@ body {
     padding: 25px;
 }
 
-/* SOFTWARE CARD */
+/* =================================
+   8. SOFTWARE CARD
+================================= */
 
 .software-card {
     background: #FFFFFF;
@@ -152,9 +172,11 @@ body {
     display: flex;
     flex-direction: column;
     box-shadow: 0 4px 12px rgba(80, 50, 110, 0.07);
-    transition: transform 0.35s ease,
-                box-shadow 0.35s ease,
-                border-color 0.35s ease;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
 }
 
 /* CARD IMAGE */
@@ -165,11 +187,13 @@ body {
     object-fit: cover;
     object-position: top;
     display: block;
-    background-color: #F5F0FF;
+    background: #F5F0FF;
     border-bottom: 1px solid #E9E0F2;
 }
 
-/* CARD CONTENT */
+/* =================================
+   9. CARD CONTENT
+================================= */
 
 .card-content {
     padding: 18px;
@@ -178,15 +202,11 @@ body {
     flex: 1;
 }
 
-/* CARD TITLE */
-
 .card-content h3 {
     color: #68458F;
     font-size: 20px;
     margin-bottom: 10px;
 }
-
-/* CARD DESCRIPTION */
 
 .card-content p {
     color: #51475E;
@@ -212,7 +232,7 @@ body {
     transition: all 0.3s ease;
 }
 
-/* BUTTON HOVER */
+/* DOWNLOAD BUTTON HOVER */
 
 .card-content a:hover {
     background: #7955A6;
@@ -228,7 +248,109 @@ body {
     border-color: #B99BE5;
 }
 
-/* FOOTER */
+/* =================================
+   10. SOFTWARE REPOSITORY SECTION
+================================= */
+
+.repository-section {
+    margin-top: 45px;
+    padding: 30px;
+    background: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(80, 50, 110, 0.08);
+}
+
+/* REPOSITORY MAIN HEADING */
+
+.repository-title {
+    text-align: center;
+    color: #68458F;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* REPOSITORY DESCRIPTION */
+
+.repository-description {
+    text-align: center;
+    color: #665875;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+/* REPOSITORY CATEGORY */
+
+.repository-category {
+    margin-bottom: 28px;
+    padding: 20px;
+    background: #FBF9FF;
+    border: 1px solid #E6D9F5;
+    border-radius: 12px;
+}
+
+/* REPOSITORY CATEGORY HEADING */
+
+.repository-category h2 {
+    color: #72519B;
+    font-size: 21px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #E5D8F5;
+    padding-bottom: 10px;
+}
+
+/* =================================
+   11. REPOSITORY BUTTON GRID
+================================= */
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* REPOSITORY BUTTON */
+
+.button-grid a {
+    text-decoration: none;
+    display: block;
+}
+
+.button-grid button {
+    width: 100%;
+    min-height: 48px;
+
+    background: #FFFFFF;
+    color: #7955A6;
+
+    border: 1.5px solid #B99BE5;
+    border-radius: 9px;
+
+    padding: 12px 8px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+/* REPOSITORY BUTTON HOVER */
+
+.button-grid button:hover {
+    background: #7955A6;
+    color: #FFFFFF;
+
+    border-color: #7955A6;
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 6px 14px rgba(100, 65, 145, 0.18);
+}
+
+/* =================================
+   12. FOOTER
+================================= */
 
 footer {
     text-align: center;
@@ -240,15 +362,25 @@ footer {
     font-size: 14px;
 }
 
-/* TABLET */
+/* =================================
+   13. TABLET RESPONSIVE DESIGN
+================================= */
 
 @media (max-width: 950px) {
+
     .software-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    .button-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
 }
 
-/* MOBILE */
+/* =================================
+   14. MOBILE RESPONSIVE DESIGN
+================================= */
 
 @media (max-width: 600px) {
 
@@ -260,27 +392,94 @@ footer {
         font-size: 23px;
     }
 
+    .intro-section,
+    .why-section {
+        padding: 18px;
+    }
+
     .software-grid {
         grid-template-columns: 1fr;
         padding: 15px;
+    }
+
+    .software-card img {
+        height: 200px;
     }
 
     .category summary {
         font-size: 17px;
     }
 
-    .software-card img {
-        height: 200px;
+    .repository-section {
+        padding: 15px;
     }
+
+    .repository-title {
+        font-size: 23px;
+    }
+
+    .repository-category {
+        padding: 14px;
+    }
+
+    .repository-category h2 {
+        font-size: 18px;
+    }
+
+    .button-grid {
+        grid-template-columns: 1fr;
+    }
+
 }
 
-/* ACCESSIBILITY */
+/* =================================
+   15. ACCESSIBILITY
+================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
     *,
     *::before,
     *::after {
         transition: none !important;
         scroll-behavior: auto !important;
     }
+
+}
+.repository-section {
+    background: white;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 1200px;
+}
+
+.repository-section h2 {
+    text-align: center;
+    color: #5b21b6;
+    margin-bottom: 10px;
+}
+
+.repository-section > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.repository-section .software-card {
+    background: #ffffff;
+    border: 2px solid #d8b4fe;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.repository-section .software-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.repository-section .software-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(91, 33, 182, 0.2);
 }
