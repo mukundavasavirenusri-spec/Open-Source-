@@ -1,7 +1,7 @@
 
-/* =================================
-   1. GENERAL SETTINGS
-================================= */
+/* =========================================
+   GLOBAL STYLES
+========================================= */
 
 * {
     margin: 0;
@@ -14,111 +14,142 @@ html {
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #D8B4FE;
-    color: #393047;
-    line-height: 1.7;
-    padding: 25px 5%;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E1E4E5;
+    color: #1D262E;
+    line-height: 1.6;
 }
 
-/* =================================
-   2. MAIN HEADER
-================================= */
+
+/* =========================================
+   HEADER
+========================================= */
 
 .main-header {
+    background: linear-gradient(135deg, #1D262E, #5B7994);
+    color: #FFFFFF;
     text-align: center;
-    background: #FFFFFF;
-    padding: 35px 20px;
-    border-radius: 15px;
-    margin-bottom: 30px;
-    box-shadow: 0 5px 18px rgba(80, 50, 110, 0.10);
+    padding: 55px 20px;
 }
 
 .main-header h1 {
-    color: #68458F;
-    font-size: 32px;
-    margin-bottom: 8px;
+    font-size: 36px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
 }
 
 .main-header p {
-    color: #806A99;
-    font-size: 16px;
+    font-size: 18px;
+    color: #B3DDFD;
 }
 
-/* =================================
-   3. INTRODUCTION SECTION
-================================= */
 
-.intro-section,
+/* =========================================
+   COMMON SECTION STYLES
+========================================= */
+
+section {
+    margin: 30px auto;
+    width: 92%;
+    max-width: 1250px;
+    padding: 30px;
+    border-radius: 14px;
+}
+
+section h2 {
+    color: #637D96;
+    margin-bottom: 18px;
+    font-size: 25px;
+}
+
+
+/* =========================================
+   INTRODUCTION SECTION
+========================================= */
+
+.intro-section {
+    background-color: #FFFFFF;
+    border-left: 6px solid #637D96;
+    box-shadow: 0 4px 14px rgba(29, 38, 46, 0.08);
+}
+
+.intro-section p {
+    font-size: 16px;
+    text-align: justify;
+}
+
+
+/* =========================================
+   WHY OPEN SOURCE SECTION
+========================================= */
+
 .why-section {
-    background: #FFFFFF;
-    padding: 28px;
-    border-radius: 13px;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 14px rgba(80, 50, 110, 0.08);
+    background-color: #BDD3E4;
+    border-left: 6px solid #5B7994;
 }
 
-.intro-section h2,
-.why-section h2 {
-    color: #72519B;
-    margin-bottom: 12px;
-    font-size: 24px;
-}
-
-.intro-section p,
 .why-section p {
-    color: #51475E;
-    font-size: 16px;
+    margin-bottom: 12px;
 }
-
-/* =================================
-   4. WHY OPEN SOURCE LIST
-================================= */
 
 .why-section ol {
     padding-left: 25px;
-    margin-top: 12px;
 }
 
 .why-section li {
-    margin-bottom: 8px;
-    color: #51475E;
+    margin-bottom: 12px;
+    padding-left: 5px;
 }
 
-/* =================================
-   5. EXAMPLES SECTION
-================================= */
+.why-section li b {
+    color: #1D262E;
+}
+
+
+/* =========================================
+   EXAMPLES OF OPEN SOURCE
+========================================= */
+
+.examples-section {
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(29, 38, 46, 0.08);
+}
 
 .examples-section > h1 {
-    color: #68458F;
     text-align: center;
-    margin: 35px 0 25px;
-    font-size: 29px;
+    color: #637D96;
+    font-size: 30px;
+    margin-bottom: 30px;
 }
 
-/* =================================
-   6. CATEGORY ACCORDION
-================================= */
+
+/* =========================================
+   CATEGORY ACCORDION WITH + AND -
+========================================= */
 
 .category {
-    background: #FFFFFF;
-    border-radius: 13px;
-    margin-bottom: 22px;
+    background-color: #F5F8FA;
+    border: 1px solid #BDD3E4;
+    border-radius: 12px;
+    margin-bottom: 25px;
     overflow: hidden;
-    box-shadow: 0 4px 14px rgba(80, 50, 110, 0.08);
 }
 
+/* Category Heading */
+
 .category summary {
-    padding: 20px 25px;
-    color: #68458F;
-    font-size: 21px;
-    font-weight: 700;
-    cursor: pointer;
     list-style: none;
+    background-color: #BDD3E4;
+    color: #1D262E;
+    padding: 17px 55px 17px 20px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
     position: relative;
-    padding-right: 65px;
-    transition: background 0.3s ease;
 }
+
+/* Remove Default Arrow */
 
 .category summary::-webkit-details-marker {
     display: none;
@@ -129,357 +160,310 @@ body {
 .category summary::after {
     content: "+";
     position: absolute;
-    right: 25px;
+    right: 20px;
     top: 50%;
     transform: translateY(-50%);
-    font-size: 30px;
-    color: #8964B2;
-    font-weight: 400;
+    font-size: 28px;
+    font-weight: normal;
+    color: #1D262E;
+    transition: 0.3s ease;
 }
+
+/* MINUS SYMBOL */
 
 .category[open] summary::after {
     content: "−";
+    color: #FFFFFF;
 }
+
+/* Hover Effect */
 
 .category summary:hover {
-    background: #F5EEFF;
+    background-color: #B3DDFD;
+    color: #1D262E;
 }
+
+/* Open Category */
 
 .category[open] summary {
-    border-bottom: 1px solid #E8DDF5;
+    background-color: #637D96;
+    color: #FFFFFF;
+    border-bottom: 2px solid #5B7994;
 }
 
-/* =================================
-   7. SOFTWARE CARDS GRID
-================================= */
+
+/* =========================================
+   SOFTWARE GRID
+========================================= */
 
 .software-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 24px;
     padding: 25px;
 }
 
-/* =================================
-   8. SOFTWARE CARD
-================================= */
+
+/* =========================================
+   SOFTWARE CARDS
+========================================= */
 
 .software-card {
-    background: #FFFFFF;
-    border: 1px solid #E3D5F3;
+    background-color: #FFFFFF;
+    border: 1px solid #E1E4E5;
     border-radius: 13px;
     overflow: hidden;
     display: flex;
     flex-direction: column;
-    box-shadow: 0 4px 12px rgba(80, 50, 110, 0.07);
-
-    transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease,
-        border-color 0.35s ease;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
-/* CARD IMAGE */
+.software-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(29, 38, 46, 0.16);
+    border-color: #637D96;
+}
+
+
+/* =========================================
+   SOFTWARE IMAGES
+========================================= */
 
 .software-card img {
+    display: block;
     width: 100%;
     height: 190px;
     object-fit: cover;
-    object-position: top;
-    display: block;
-    background: #F5F0FF;
-    border-bottom: 1px solid #E9E0F2;
+    object-position: top center;
+    background-color: #BDD3E4;
 }
 
-/* =================================
-   9. CARD CONTENT
-================================= */
+
+/* =========================================
+   CARD CONTENT
+========================================= */
 
 .card-content {
-    padding: 18px;
+    padding: 20px;
     display: flex;
     flex-direction: column;
-    flex: 1;
+    flex-grow: 1;
 }
 
 .card-content h3 {
-    color: #68458F;
-    font-size: 20px;
+    color: #637D96;
+    font-size: 19px;
     margin-bottom: 10px;
 }
 
 .card-content p {
-    color: #51475E;
+    color: #1D262E;
     font-size: 14px;
     line-height: 1.7;
-    margin-bottom: 20px;
-    flex: 1;
+    flex-grow: 1;
 }
 
-/* DOWNLOAD BUTTON */
 
-.card-content a {
-    align-self: flex-end;
-    display: inline-block;
-    background: #FFFFFF;
-    color: #7955A6;
-    border: 1.5px solid #B99BE5;
-    border-radius: 8px;
-    padding: 9px 17px;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
-    transition: all 0.3s ease;
-}
-
-/* DOWNLOAD BUTTON HOVER */
-
-.card-content a:hover {
-    background: #7955A6;
-    color: #FFFFFF;
-    border-color: #7955A6;
-}
-
-/* COMPLETE CARD HOVER */
-
-.software-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 13px 28px rgba(100, 65, 145, 0.18);
-    border-color: #B99BE5;
-}
-
-/* =================================
-   10. SOFTWARE REPOSITORY SECTION
-================================= */
+/* =========================================
+   SOFTWARE REPOSITORY SECTION
+========================================= */
 
 .repository-section {
-    margin-top: 45px;
-    padding: 30px;
-    background: #FFFFFF;
-    border-radius: 15px;
-    box-shadow: 0 5px 18px rgba(80, 50, 110, 0.08);
+    background-color: #FFFFFF;
+    box-shadow: 0 4px 16px rgba(29, 38, 46, 0.08);
 }
-
-/* REPOSITORY MAIN HEADING */
 
 .repository-title {
     text-align: center;
-    color: #68458F;
+    color: #637D96;
     font-size: 30px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
-
-/* REPOSITORY DESCRIPTION */
 
 .repository-description {
     text-align: center;
-    color: #665875;
-    font-size: 15px;
-    margin-bottom: 35px;
+    max-width: 850px;
+    margin: 0 auto 30px;
+    color: #1D262E;
+    font-size: 16px;
 }
 
-/* REPOSITORY CATEGORY */
+
+/* =========================================
+   REPOSITORY CATEGORY
+========================================= */
 
 .repository-category {
-    margin-bottom: 28px;
-    padding: 20px;
-    background: #FBF9FF;
-    border: 1px solid #E6D9F5;
-    border-radius: 12px;
+    background-color: #BDD3E4;
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 30px;
 }
-
-/* REPOSITORY CATEGORY HEADING */
 
 .repository-category h2 {
-    color: #72519B;
-    font-size: 21px;
+    color: #1D262E;
+    font-size: 23px;
+    border-bottom: 2px solid #637D96;
+    padding-bottom: 12px;
     margin-bottom: 20px;
-    border-bottom: 2px solid #E5D8F5;
-    padding-bottom: 10px;
 }
 
-/* =================================
-   11. REPOSITORY BUTTON GRID
-================================= */
 
-.button-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 18px;
+/* =========================================
+   REPOSITORY SOFTWARE CARDS
+========================================= */
+
+.repository-category .software-grid {
+    padding: 0;
+    gap: 22px;
 }
 
-/* REPOSITORY BUTTON */
+.repository-category .software-card {
+    background-color: #FFFFFF;
+    border: 1px solid #637D96;
+    border-radius: 13px;
+}
 
-.button-grid a {
+.repository-category .software-card img {
+    height: 190px;
+    object-fit: cover;
+}
+
+.repository-category .card-content {
+    padding: 20px;
+}
+
+.repository-category .card-content h3 {
+    color: #5B7994;
+}
+
+
+/* =========================================
+   DOWNLOAD BUTTON
+========================================= */
+
+.repository-category .card-content a {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 18px;
+    padding: 11px 22px;
+    background-color: #1D262E;
+    color: #FFFFFF;
+    border: 2px solid #1D262E;
+    border-radius: 8px;
     text-decoration: none;
-    display: block;
-}
-
-.button-grid button {
-    width: 100%;
-    min-height: 48px;
-
-    background: #FFFFFF;
-    color: #7955A6;
-
-    border: 1.5px solid #B99BE5;
-    border-radius: 9px;
-
-    padding: 12px 8px;
-
-    font-size: 15px;
-    font-weight: 600;
-
-    cursor: pointer;
-
+    font-size: 14px;
+    font-weight: bold;
     transition: all 0.3s ease;
 }
 
-/* REPOSITORY BUTTON HOVER */
-
-.button-grid button:hover {
-    background: #7955A6;
+.repository-category .card-content a:hover {
+    background-color: #5B7994;
+    border-color: #5B7994;
     color: #FFFFFF;
-
-    border-color: #7955A6;
-
-    transform: translateY(-4px);
-
-    box-shadow: 0 6px 14px rgba(100, 65, 145, 0.18);
+    transform: translateY(-2px);
 }
 
-/* =================================
-   12. FOOTER
-================================= */
+
+/* =========================================
+   FOOTER
+========================================= */
 
 footer {
+    background-color: #1D262E;
+    color: #FFFFFF;
     text-align: center;
-    background: #FFFFFF;
-    padding: 22px;
-    margin-top: 35px;
-    border-radius: 12px;
-    color: #72519B;
-    font-size: 14px;
+    padding: 30px 15px;
+    margin-top: 40px;
 }
 
-/* =================================
-   13. TABLET RESPONSIVE DESIGN
-================================= */
+footer p {
+    margin: 6px 0;
+    font-size: 15px;
+}
 
-@media (max-width: 950px) {
+footer p:last-child {
+    color: #B3DDFD;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 950px) {
 
     .software-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .button-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    .main-header h1 {
+        font-size: 30px;
     }
 
+    section {
+        width: 95%;
+    }
 }
 
-/* =================================
-   14. MOBILE RESPONSIVE DESIGN
-================================= */
 
-@media (max-width: 600px) {
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+========================================= */
 
-    body {
-        padding: 12px;
+@media screen and (max-width: 600px) {
+
+    .main-header {
+        padding: 35px 15px;
     }
 
     .main-header h1 {
-        font-size: 23px;
+        font-size: 24px;
     }
 
-    .intro-section,
-    .why-section {
+    .main-header p {
+        font-size: 15px;
+    }
+
+    section {
+        width: 94%;
         padding: 18px;
+        margin: 20px auto;
     }
 
     .software-grid {
         grid-template-columns: 1fr;
         padding: 15px;
+        gap: 18px;
+    }
+
+    .repository-category {
+        padding: 15px;
+    }
+
+    .repository-category .software-grid {
+        padding: 0;
+    }
+
+    .examples-section > h1,
+    .repository-title {
+        font-size: 24px;
+    }
+
+    .category summary {
+        font-size: 16px;
+    }
+
+    .repository-category h2 {
+        font-size: 19px;
     }
 
     .software-card img {
         height: 200px;
     }
 
-    .category summary {
-        font-size: 17px;
+    .card-content {
+        padding: 16px;
     }
-
-    .repository-section {
-        padding: 15px;
-    }
-
-    .repository-title {
-        font-size: 23px;
-    }
-
-    .repository-category {
-        padding: 14px;
-    }
-
-    .repository-category h2 {
-        font-size: 18px;
-    }
-
-    .button-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
-
-/* =================================
-   15. ACCESSIBILITY
-================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        transition: none !important;
-        scroll-behavior: auto !important;
-    }
-
-}
-.repository-section {
-    background: white;
-    padding: 30px;
-    margin: 30px auto;
-    border-radius: 15px;
-    max-width: 1200px;
-}
-
-.repository-section h2 {
-    text-align: center;
-    color: #5b21b6;
-    margin-bottom: 10px;
-}
-
-.repository-section > p {
-    text-align: center;
-    margin-bottom: 25px;
-}
-
-.repository-section .software-card {
-    background: #ffffff;
-    border: 2px solid #d8b4fe;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: 0.3s;
-}
-
-.repository-section .software-card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-}
-
-.repository-section .software-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 8px 18px rgba(91, 33, 182, 0.2);
 }
