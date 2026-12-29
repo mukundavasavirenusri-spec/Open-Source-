@@ -1,673 +1,1860 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Open Source & Software Repository Club</title>
-    <link rel="stylesheet" href="open.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Source — Software Directory</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23162b4d'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23cbd5e1'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="open.css">
 </head>
-
 <body>
 
-<header class="main-header">
-    <h1>Open Source & Software Repository Club</h1>
-    <p>Explore. Learn. Create. Collaborate.</p>
-</header>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a href="#top" class="brand" aria-label="Open Source Home">
+        <svg class="brand-icon" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="5" fill="#294c7a" />
+          <circle cx="16" cy="16" r="8" fill="none" stroke="#ffffff" stroke-width="2.4" />
+          <path d="M16 11 L16 21 M11 16 L21 16" stroke="#dbe4ef" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <span>Open Source</span>
+      </a>
 
-<main>
+      <form class="search-form" action="#catalog" method="get" role="search" aria-label="Search open source directory">
+        <label for="directory-search" class="sr-only">Search software name or category</label>
+        <input
+          id="directory-search"
+          name="q"
+          type="search"
+          class="search-input"
+          placeholder="Search software, category, or license..."
+          autocomplete="off"
+        >
+        <button type="submit" class="search-button">Search</button>
+      </form>
 
-<section class="intro-section">
-    <h2>What is Open Source?</h2>
-    <p>
-        Open Source refers to software whose source code is publicly
-        available for anyone to view, use, modify, and distribute
-        according to its license. It allows developers to collaborate,
-        improve software, fix bugs, and create new features.
-        Open-source software encourages learning, innovation, and teamwork.
-    </p>
-</section>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#categories">Categories</a>
+        <a href="#catalog">Directory</a>
+      </nav>
+    </div>
+  </header>
 
-<section class="why-section">
-    <h2>Why is Open Source Used?</h2>
-    <p>Open Source is used for the following purposes:</p>
-    <ol>
-        <li><b>Learning:</b> Students can learn programming by studying real-world source code.</li>
-        <li><b>Collaboration:</b> Developers from different places can work together.</li>
-        <li><b>Customization:</b> Users can modify software according to their needs.</li>
-        <li><b>Bug Fixing:</b> Developers can identify and fix software errors.</li>
-        <li><b>Innovation:</b> New features and technologies can be developed.</li>
-        <li><b>Cost Saving:</b> Many open-source software programs are available free of cost.</li>
-    </ol>
-</section>
+  <!-- Overview Hero Banner -->
+  <section id="top" class="hero">
+    <div id="overview" class="hero-inner">
+      <p class="hero-eyebrow">Reference Catalogue &amp; Windows Installation Guide</p>
+      <h1>Open Source Software Directory</h1>
+      <p class="hero-lead">
+        A structured reference portal organizing 28 engineering, scientific, programming, graphics, and productivity
+        tools into six non-overlapping categories. Each entry provides Windows laptop storage requirements, an
+        installation video tutorial, an official download page, and a full description dialog built strictly with
+        HTML and CSS.
+      </p>
 
-
-<!-- ===================================
-     EXAMPLES OF OPEN SOURCE
-     IMAGES + NAMES + DESCRIPTIONS
-     NO DOWNLOAD BUTTONS
-=================================== -->
-
-<section class="examples-section">
-    <h1>Examples of Open Source</h1>
-
-    <!-- DOCUMENTATION AND MEDIA -->
-
-    <details class="category" open>
-        <summary>Documentation and Media</summary>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmiktex.org%2F?w=800" alt="LaTeX MiKTeX">
-                <div class="card-content">
-                    <h3>LaTeX (MiKTeX)</h3>
-                    <p>A document preparation system used for professional reports, research papers and technical documents.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.libreoffice.org%2F?w=800" alt="LibreOffice">
-                <div class="card-content">
-                    <h3>LibreOffice</h3>
-                    <p>A free office suite used for documents, spreadsheets, presentations and databases.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.scribus.net%2F?w=800" alt="Scribus">
-                <div class="card-content">
-                    <h3>Scribus</h3>
-                    <p>An open-source desktop publishing application used to design magazines, brochures and newsletters.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.gimp.org%2F?w=800" alt="GIMP">
-                <div class="card-content">
-                    <h3>GIMP</h3>
-                    <p>An image editing application used for photo retouching, image manipulation and graphic design.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Finkscape.org%2F?w=800" alt="Inkscape">
-                <div class="card-content">
-                    <h3>Inkscape</h3>
-                    <p>A vector graphics editor used to create logos, illustrations, diagrams and artwork.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.zotero.org%2F?w=800" alt="Zotero">
-                <div class="card-content">
-                    <h3>Zotero</h3>
-                    <p>A reference management tool used to collect, organize and cite research papers.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.videolan.org%2Fvlc%2F?w=800" alt="VLC Media Player">
-                <div class="card-content">
-                    <h3>VLC Media Player</h3>
-                    <p>A free multimedia player supporting many audio and video formats.</p>
-                </div>
-            </div>
-
+      <div class="summary-grid" aria-label="Directory summary">
+        <div class="summary-item">
+          <span class="summary-value">28</span>
+          <span class="summary-label">Total Tools</span>
         </div>
-    </details>
-
-
-    <!-- ELECTRONICS -->
-
-    <details class="category" open>
-        <summary>Electronics, EDA and Embedded</summary>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.kicad.org%2F?w=800" alt="KiCad">
-                <div class="card-content">
-                    <h3>KiCad</h3>
-                    <p>An electronic design automation tool used to create circuit diagrams and PCB layouts.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fngspice.sourceforge.io%2F?w=800" alt="NGspice">
-                <div class="card-content">
-                    <h3>NGspice</h3>
-                    <p>An open-source circuit simulator used to analyze and simulate electronic circuits.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2Fghdl%2Fghdl?w=800" alt="GHDL">
-                <div class="card-content">
-                    <h3>GHDL</h3>
-                    <p>An open-source VHDL simulator used for hardware description language development and testing.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fsdcc.sourceforge.net%2F?w=800" alt="SDCC">
-                <div class="card-content">
-                    <h3>SDCC</h3>
-                    <p>A small device C compiler used for programming microcontrollers and embedded systems.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffritzing.org%2F?w=800" alt="Fritzing">
-                <div class="card-content">
-                    <h3>Fritzing</h3>
-                    <p>A software tool used to design electronic circuits, breadboard layouts and PCB prototypes.</p>
-                </div>
-            </div>
-
+        <div class="summary-item">
+          <span class="summary-value">6</span>
+          <span class="summary-label">Categories</span>
         </div>
-    </details>
-
-
-    <!-- MAP, MODELING AND SIMULATIONS -->
-
-    <details class="category" open>
-        <summary>Map, Modeling and Simulations</summary>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.scilab.org%2F?w=800" alt="Scilab">
-                <div class="card-content">
-                    <h3>Scilab</h3>
-                    <p>A scientific computing platform used for numerical calculations and engineering.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.sagemath.org%2F?w=800" alt="SageMath">
-                <div class="card-content">
-                    <h3>SageMath</h3>
-                    <p>An open-source mathematics system used for algebra, calculus and mathematical research.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmaxima.sourceforge.io%2F?w=800" alt="Maxima">
-                <div class="card-content">
-                    <h3>Maxima</h3>
-                    <p>A computer algebra system used for symbolic mathematics, equations and calculus.</p>
-                </div>
-            </div>
-
+        <div class="summary-item">
+          <span class="summary-value">Windows</span>
+          <span class="summary-label">Storage Estimates</span>
         </div>
-    </details>
-
-
-    <!-- OPERATING SYSTEM AND DEVELOPMENT TOOLS -->
-
-    <details class="category" open>
-        <summary>Operating System and Core Development Tools</summary>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.kernel.org%2F?w=800" alt="Linux">
-                <div class="card-content">
-                    <h3>Linux</h3>
-                    <p>An open-source operating system kernel used in servers, computers and embedded devices.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.python.org%2F?w=800" alt="Python">
-                <div class="card-content">
-                    <h3>Python</h3>
-                    <p>A programming language used in web development, automation, AI and data science.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnumpy.org%2F?w=800" alt="NumPy">
-                <div class="card-content">
-                    <h3>NumPy</h3>
-                    <p>A Python library used for numerical computing and multidimensional arrays.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fscipy.org%2F?w=800" alt="SciPy">
-                <div class="card-content">
-                    <h3>SciPy</h3>
-                    <p>A Python library used for scientific computing, optimization, statistics and integration.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmatplotlib.org%2F?w=800" alt="Matplotlib">
-                <div class="card-content">
-                    <h3>Matplotlib</h3>
-                    <p>A Python visualization library used to create graphs, charts and scientific plots.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.r-project.org%2F?w=800" alt="R Programming">
-                <div class="card-content">
-                    <h3>R Programming</h3>
-                    <p>A programming language used for statistical computing and data visualization.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjupyter.org%2F?w=800" alt="Jupyter Notebook">
-                <div class="card-content">
-                    <h3>Jupyter Notebook</h3>
-                    <p>An interactive computing environment used to write code and visualize data.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcode.visualstudio.com%2F?w=800" alt="Visual Studio Code">
-                <div class="card-content">
-                    <h3>Visual Studio Code</h3>
-                    <p>A source code editor supporting multiple programming languages and extensions.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnetbeans.apache.org%2F?w=800" alt="Apache NetBeans">
-                <div class="card-content">
-                    <h3>Apache NetBeans</h3>
-                    <p>An integrated development environment used for Java and application development.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.anaconda.com%2F?w=800" alt="Anaconda">
-                <div class="card-content">
-                    <h3>Anaconda</h3>
-                    <p>A Python and R distribution used for data science and machine learning environments.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fopencv.org%2F?w=800" alt="OpenCV">
-                <div class="card-content">
-                    <h3>OpenCV</h3>
-                    <p>An open-source computer vision library used for image processing and object detection.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Feclipseide.org%2F?w=800" alt="Eclipse">
-                <div class="card-content">
-                    <h3>Eclipse</h3>
-                    <p>An integrated development environment widely used for Java programming.</p>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnotepad-plus-plus.org%2F?w=800" alt="Notepad++">
-                <div class="card-content">
-                    <h3>Notepad++</h3>
-                    <p>A free source code and text editor that supports multiple programming languages.</p>
-                </div>
-            </div>
-
+        <div class="summary-item">
+          <span class="summary-value">HTML &amp; CSS</span>
+          <span class="summary-label">Zero JavaScript</span>
         </div>
-    </details>
+      </div>
+    </div>
+  </section>
 
-
-    <!-- PDF READERS -->
-
-    <details class="category" open>
-        <summary>PDF Readers</summary>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.foxit.com%2Fpdf-reader%2F?w=800" alt="Foxit PDF Reader">
-                <div class="card-content">
-                    <h3>Foxit PDF Reader</h3>
-                    <p>A PDF application used to view, print, annotate and manage PDF documents.</p>
-                </div>
-            </div>
-
-        </div>
-    </details>
-
-</section>
-
-
-<!-- ===================================
-     SOFTWARE REPOSITORY
-     IMAGES + DESCRIPTIONS + DOWNLOADS
-=================================== -->
-
-<section class="repository-section">
-
-    <h1 class="repository-title">Software Repository Section</h1>
-
-    <p class="repository-description">
-        Explore and download open-source software from their
-        official websites. Click on any software download button
-        to visit its official download page.
-    </p>
-
-
-    <!-- DOCUMENTATION AND MEDIA -->
-
-    <div class="repository-category">
-        <h2>Documentation and Media</h2>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmiktex.org%2F?w=800" alt="LaTeX MiKTeX">
-                <div class="card-content">
-                    <h3>LaTeX (MiKTeX)</h3>
-                    <p>A document preparation system used for professional reports, research papers and technical documents.</p>
-                    <a href="https://miktex.org/download" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.libreoffice.org%2F?w=800" alt="LibreOffice">
-                <div class="card-content">
-                    <h3>LibreOffice</h3>
-                    <p>A free office suite used for documents, spreadsheets, presentations and databases.</p>
-                    <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.scribus.net%2F?w=800" alt="Scribus">
-                <div class="card-content">
-                    <h3>Scribus</h3>
-                    <p>An open-source desktop publishing application used to design magazines, brochures and newsletters.</p>
-                    <a href="https://www.scribus.net/downloads/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.gimp.org%2F?w=800" alt="GIMP">
-                <div class="card-content">
-                    <h3>GIMP</h3>
-                    <p>An image editing application used for photo retouching, image manipulation and graphic design.</p>
-                    <a href="https://www.gimp.org/downloads/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Finkscape.org%2F?w=800" alt="Inkscape">
-                <div class="card-content">
-                    <h3>Inkscape</h3>
-                    <p>A vector graphics editor used to create logos, illustrations, diagrams and artwork.</p>
-                    <a href="https://inkscape.org/release/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.zotero.org%2F?w=800" alt="Zotero">
-                <div class="card-content">
-                    <h3>Zotero</h3>
-                    <p>A reference management tool used to collect, organize and cite research papers.</p>
-                    <a href="https://www.zotero.org/download/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.videolan.org%2Fvlc%2F?w=800" alt="VLC Media Player">
-                <div class="card-content">
-                    <h3>VLC Media Player</h3>
-                    <p>A free multimedia player supporting many audio and video formats.</p>
-                    <a href="https://www.videolan.org/vlc/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-        </div>
+  <!-- Main Directory -->
+  <main class="container">
+    <div id="categories" class="section-intro">
+      <h2>Categories Overview</h2>
+      <p>Each category appears once and contains its full set of software entries.</p>
     </div>
 
+    <nav class="category-nav" aria-label="Jump to category">
+      <a href="#cat-electronics" class="category-pill">
+        <span>Electronics, EDA &amp; Embedded</span>
+        <span class="pill-count">5</span>
+      </a>
+      <a href="#cat-programming" class="category-pill">
+        <span>Programming, IDEs &amp; Systems</span>
+        <span class="pill-count">6</span>
+      </a>
+      <a href="#cat-datascience" class="category-pill">
+        <span>Data Science, AI &amp; Computing</span>
+        <span class="pill-count">6</span>
+      </a>
+      <a href="#cat-mathematics" class="category-pill">
+        <span>Mathematics &amp; Statistics</span>
+        <span class="pill-count">3</span>
+      </a>
+      <a href="#cat-graphics" class="category-pill">
+        <span>Graphics, Publishing &amp; Media</span>
+        <span class="pill-count">4</span>
+      </a>
+      <a href="#cat-productivity" class="category-pill">
+        <span>Office, Research &amp; Documents</span>
+        <span class="pill-count">4</span>
+      </a>
+    </nav>
 
-    <!-- ELECTRONICS -->
-
-    <div class="repository-category">
-        <h2>Electronics, EDA and Embedded</h2>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.kicad.org%2F?w=800" alt="KiCad">
-                <div class="card-content">
-                    <h3>KiCad</h3>
-                    <p>An electronic design automation tool used to create circuit diagrams and PCB layouts.</p>
-                    <a href="https://www.kicad.org/download/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fngspice.sourceforge.io%2F?w=800" alt="NGspice">
-                <div class="card-content">
-                    <h3>NGspice</h3>
-                    <p>An open-source circuit simulator used to analyze and simulate electronic circuits.</p>
-                    <a href="https://ngspice.sourceforge.io/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgithub.com%2Fghdl%2Fghdl?w=800" alt="GHDL">
-                <div class="card-content">
-                    <h3>GHDL</h3>
-                    <p>An open-source VHDL simulator used for hardware description language development and testing.</p>
-                    <a href="https://github.com/ghdl/ghdl/releases" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fsdcc.sourceforge.net%2F?w=800" alt="SDCC">
-                <div class="card-content">
-                    <h3>SDCC</h3>
-                    <p>A small device C compiler used for programming microcontrollers and embedded systems.</p>
-                    <a href="https://sdcc.sourceforge.net/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ffritzing.org%2F?w=800" alt="Fritzing">
-                <div class="card-content">
-                    <h3>Fritzing</h3>
-                    <p>A software tool used to design electronic circuits, breadboard layouts and PCB prototypes.</p>
-                    <a href="https://fritzing.org/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-        </div>
+    <div id="catalog" class="section-intro">
+      <h2>Examples of Open Source</h2>
+      <p>3 cards per row &bull; Click Description, Videos, or Download on any card.</p>
     </div>
 
-
-    <!-- MAP, MODELING AND SIMULATIONS -->
-
-    <div class="repository-category">
-        <h2>Map, Modeling and Simulations</h2>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.scilab.org%2F?w=800" alt="Scilab">
-                <div class="card-content">
-                    <h3>Scilab</h3>
-                    <p>A scientific computing platform used for numerical calculations and engineering.</p>
-                    <a href="https://www.scilab.org/download" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.sagemath.org%2F?w=800" alt="SageMath">
-                <div class="card-content">
-                    <h3>SageMath</h3>
-                    <p>An open-source mathematics system used for algebra, calculus and mathematical research.</p>
-                    <a href="https://www.sagemath.org/download.html" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmaxima.sourceforge.io%2F?w=800" alt="Maxima">
-                <div class="card-content">
-                    <h3>Maxima</h3>
-                    <p>A computer algebra system used for symbolic mathematics, equations and calculus.</p>
-                    <a href="https://sourceforge.net/projects/maxima/" target="_blank">Download ↗</a>
-                </div>
-            </div>
-
+    <!-- ================================================================
+         Category 1: Electronics, EDA & Embedded Systems (5)
+         ================================================================ -->
+    <section id="cat-electronics" class="category-section" aria-labelledby="heading-electronics">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-electronics">1. Electronics, EDA &amp; Embedded Systems</h3>
+          <span class="category-badge">5 Tools</span>
         </div>
-    </div>
+        <p class="category-description">
+          Electronic design automation suites, circuit simulators, hardware description language tools, and
+          microcontroller compilers used for schematic capture, PCB layout, SPICE analysis, digital logic
+          verification, and embedded firmware development.
+        </p>
+      </div>
 
-
-    <!-- OPERATING SYSTEM AND DEVELOPMENT TOOLS -->
-
-    <div class="repository-category">
-        <h2>Operating System and Core Development Tools</h2>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.kernel.org%2F?w=800" alt="Linux">
-                <div class="card-content">
-                    <h3>Linux</h3>
-                    <p>An open-source operating system kernel used in servers, computers and embedded devices.</p>
-                    <a href="https://www.kernel.org/" target="_blank">Download ↗</a>
-                </div>
+      <div class="card-grid">
+        <!-- 1. KiCad -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/59/KiCad-Logo.svg" alt="KiCad official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>KiCad</h4>
+            <p class="card-subtitle">PCB &amp; Schematic Suite</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.python.org%2F?w=800" alt="Python">
-                <div class="card-content">
-                    <h3>Python</h3>
-                    <p>A programming language used in web development, automation, AI and data science.</p>
-                    <a href="https://www.python.org/downloads/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~2.0–6.0 GB</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnumpy.org%2F?w=800" alt="NumPy">
-                <div class="card-content">
-                    <h3>NumPy</h3>
-                    <p>A Python library used for numerical computing and multidimensional arrays.</p>
-                    <a href="https://numpy.org/install/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v3</span>
             </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-kicad" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/A1czTNH6ro8?si=V2ryaHStrJRgTYBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.kicad.org/download/windows/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
 
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fscipy.org%2F?w=800" alt="SciPy">
-                <div class="card-content">
-                    <h3>SciPy</h3>
-                    <p>A Python library used for scientific computing, optimization, statistics and integration.</p>
-                    <a href="https://scipy.org/install/" target="_blank">Download ↗</a>
-                </div>
+        <!-- 2. NGspice -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Ngspice_logo.jpg" alt="NGspice official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>NGspice</h4>
+            <p class="card-subtitle">Circuit Simulator</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fmatplotlib.org%2F?w=800" alt="Matplotlib">
-                <div class="card-content">
-                    <h3>Matplotlib</h3>
-                    <p>A Python visualization library used to create graphs, charts and scientific plots.</p>
-                    <a href="https://matplotlib.org/stable/install/index.html" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~40–100 MB</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.r-project.org%2F?w=800" alt="R Programming">
-                <div class="card-content">
-                    <h3>R Programming</h3>
-                    <p>A programming language used for statistical computing and data visualization.</p>
-                    <a href="https://cran.r-project.org/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">BSD 3-Clause</span>
             </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-ngspice" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/r1kxtr-Jq9g?si=ytlv6VIBJ7PUIVNk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://ngspice.sourceforge.io/download.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
 
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fjupyter.org%2F?w=800" alt="Jupyter Notebook">
-                <div class="card-content">
-                    <h3>Jupyter Notebook</h3>
-                    <p>An interactive computing environment used to write code and visualize data.</p>
-                    <a href="https://jupyter.org/install" target="_blank">Download ↗</a>
-                </div>
+        <!-- 3. VHDL -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://www.svgrepo.com/show/374164/vhdl.svg" alt="VHDL language icon" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>VHDL</h4>
+            <p class="card-subtitle">Hardware Description Language</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fcode.visualstudio.com%2F?w=800" alt="Visual Studio Code">
-                <div class="card-content">
-                    <h3>Visual Studio Code</h3>
-                    <p>A source code editor supporting multiple programming languages and extensions.</p>
-                    <a href="https://code.visualstudio.com/Download" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~50–150 MB*</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnetbeans.apache.org%2F?w=800" alt="Apache NetBeans">
-                <div class="card-content">
-                    <h3>Apache NetBeans</h3>
-                    <p>An integrated development environment used for Java and application development.</p>
-                    <a href="https://netbeans.apache.org/front/main/download/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">Standard</span>
+              <span class="spec-value">IEEE 1076</span>
             </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-vhdl" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/H2GyAIYwZbw?si=DnF56Lqxr8JsdfTY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://github.com/nickg/nvc/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
 
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.anaconda.com%2F?w=800" alt="Anaconda">
-                <div class="card-content">
-                    <h3>Anaconda</h3>
-                    <p>A Python and R distribution used for data science and machine learning environments.</p>
-                    <a href="https://www.anaconda.com/download" target="_blank">Download ↗</a>
-                </div>
+        <!-- 4. GHDL -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/ae/Ghdl_logo_github.png" alt="GHDL official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>GHDL</h4>
+            <p class="card-subtitle">VHDL Simulator</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fopencv.org%2F?w=800" alt="OpenCV">
-                <div class="card-content">
-                    <h3>OpenCV</h3>
-                    <p>An open-source computer vision library used for image processing and object detection.</p>
-                    <a href="https://opencv.org/releases/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~120–300 MB</span>
             </div>
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Feclipseide.org%2F?w=800" alt="Eclipse">
-                <div class="card-content">
-                    <h3>Eclipse</h3>
-                    <p>An integrated development environment widely used for Java programming.</p>
-                    <a href="https://eclipseide.org/" target="_blank">Download ↗</a>
-                </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2+</span>
             </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-ghdl" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/DF2nm_O0KW4?si=Km3OYH7ZmMha2oOm" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://github.com/ghdl/ghdl/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
 
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fnotepad-plus-plus.org%2F?w=800" alt="Notepad++">
-                <div class="card-content">
-                    <h3>Notepad++</h3>
-                    <p>A free source code and text editor that supports multiple programming languages.</p>
-                    <a href="https://notepad-plus-plus.org/downloads/" target="_blank">Download ↗</a>
-                </div>
+        <!-- 5. SDCC -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <svg class="card-logo-svg" viewBox="0 0 236 64" role="img" aria-label="SDCC Small Device C Compiler emblem">
+              <rect x="2" y="2" width="232" height="60" rx="6" fill="#162b4d" stroke="#294c7a" stroke-width="2" />
+              <rect x="14" y="14" width="36" height="36" rx="4" fill="#294c7a" stroke="#dbe4ef" stroke-width="1.5" />
+              <path d="M22 14 V8 M32 14 V8 M42 14 V8 M22 50 V56 M32 50 V56 M42 50 V56 M14 24 H8 M14 32 H8 M14 40 H8 M50 24 H56 M50 32 H56 M50 40 H56" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" />
+              <text x="32" y="37" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">C</text>
+              <text x="68" y="33" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.5">SDCC</text>
+              <text x="68" y="48" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.4">SMALL DEVICE C COMPILER</text>
+            </svg>
+          </div>
+          <div class="card-heading">
+            <h4>SDCC</h4>
+            <p class="card-subtitle">Microcontroller C Compiler</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~90–150 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-sdcc" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/JJcnARsFnsE?si=96IDd6ivwHA_F1u2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://sourceforge.net/projects/sdcc/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
 
+    <!-- ================================================================
+         Category 2: Programming, IDEs & Systems (6)
+         ================================================================ -->
+    <section id="cat-programming" class="category-section" aria-labelledby="heading-programming">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-programming">2. Programming, IDEs &amp; Systems</h3>
+          <span class="category-badge">6 Tools</span>
         </div>
-    </div>
+        <p class="category-description">
+          Core programming languages, integrated development environments, lightweight code editors, and
+          open-source operating system platforms that form the foundation for software engineering, automation,
+          and system administration workflows.
+        </p>
+      </div>
 
-
-    <!-- PDF READERS -->
-
-    <div class="repository-category">
-        <h2>PDF Readers</h2>
-        <div class="software-grid">
-
-            <div class="software-card">
-                <img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.foxit.com%2Fpdf-reader%2F?w=800" alt="Foxit PDF Reader">
-                <div class="card-content">
-                    <h3>Foxit PDF Reader</h3>
-                    <p>A PDF application used to view, print, annotate and manage PDF documents.</p>
-                    <a href="https://www.foxit.com/pdf-reader/" target="_blank">Download ↗</a>
-                </div>
+      <div class="card-grid">
+        <!-- 6. Python -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Python</h4>
+            <p class="card-subtitle">Programming Language</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
             </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~100–250 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">PSF</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-python" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/HiWRkyUOogU?si=RNLYTInjMI_r6w4Q" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.python.org/downloads/windows/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
 
+        <!-- 7. VS Code -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Visual Studio Code official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>VS Code</h4>
+            <p class="card-subtitle">Source Code Editor</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~350–500 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">MIT (Core)</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-vscode" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/h6fsKGBx4Es?si=gHA3ylpFDqo7Iocn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 8. Notepad++ -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notepadplusplus/notepadplusplus-original.svg" alt="Notepad++ official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Notepad++</h4>
+            <p class="card-subtitle">Lightweight Text Editor</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~15–25 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v3</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-notepadpp" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/52uXfu976cY?si=wzffnCsT8HmrRGjB" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://notepad-plus-plus.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 9. Eclipse -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" alt="Eclipse IDE official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Eclipse</h4>
+            <p class="card-subtitle">Java &amp; Multi-Language IDE</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~500 MB–1.2 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">EPL 2.0</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-eclipse" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/Xy7OrwaHvRQ?si=1M7Ar0eIqfFs-ewZ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.eclipse.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 10. Apache NetBeans -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netbeans/netbeans-original.svg" alt="Apache NetBeans official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Apache NetBeans</h4>
+            <p class="card-subtitle">Integrated Development Env.</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~600 MB–1.0 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">Apache 2.0</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-netbeans" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/lmmHOPQpLK0?si=xrcM36xrDA9HwzQN" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://netbeans.apache.org/front/main/download/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 11. Linux -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux official Tux mascot logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Linux</h4>
+            <p class="card-subtitle">Operating System (WSL2 / VM)</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">WSL2 / VM</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~2–25 GB*</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-linux" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/F8ngtWC0wbg?si=BXbc7ttu0DdFjQBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://ubuntu.com/download/desktop" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Category 3: Data Science, AI & Computing (6)
+         ================================================================ -->
+    <section id="cat-datascience" class="category-section" aria-labelledby="heading-datascience">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-datascience">3. Data Science, AI &amp; Computing</h3>
+          <span class="category-badge">6 Tools</span>
         </div>
+        <p class="category-description">
+          Interactive notebook environments, scientific Python distributions, computer vision libraries, and
+          numerical visualization packages designed for data analysis, machine learning, image processing, and
+          reproducible research.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- 12. Jupyter -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" alt="Project Jupyter official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Jupyter</h4>
+            <p class="card-subtitle">Interactive Notebooks</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~200–450 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">BSD 3-Clause</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-jupyter" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/8YGPfGDYAgI?si=RI1vXJHlFnOwi2nY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://jupyter.org/install" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 13. Anaconda -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" alt="Anaconda official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Anaconda</h4>
+            <p class="card-subtitle">Python/R Distribution</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~5.0–9.7 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">BSD 3-Clause</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-anaconda" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/ISUWHbjn0Lg?si=ZVO_qYxemGAQnF7n" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.anaconda.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 14. OpenCV -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" alt="OpenCV official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>OpenCV</h4>
+            <p class="card-subtitle">Computer Vision Library</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~120–500 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">Apache 2.0</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-opencv" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/j3V17t0a0fw?si=eswlFOQUe345nCuz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://opencv.org/releases/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 15. NumPy -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="NumPy official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>NumPy</h4>
+            <p class="card-subtitle">Array Computing Package</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~40–65 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">BSD 3-Clause</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-numpy" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/6kW7cuncesI?si=lEuwyGzaF_y2aOrV" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://numpy.org/install/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 16. SciPy -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/11/SCIPY_2.svg" alt="SciPy official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>SciPy</h4>
+            <p class="card-subtitle">Scientific Computing Library</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~110–150 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">BSD 3-Clause</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-scipy" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/7BRoM0Geeq0?si=4mp4qYz4zCJMWUfv" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://scipy.org/install/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 17. Matplotlib -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Matplotlib</h4>
+            <p class="card-subtitle">Plotting &amp; Visualization</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~30–60 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">PSF-based</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-matplotlib" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/JqTjyPhRHMw?si=eN3V9-JjuJSMm9F2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://matplotlib.org/stable/install/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Category 4: Mathematics & Statistics (3)
+         ================================================================ -->
+    <section id="cat-mathematics" class="category-section" aria-labelledby="heading-mathematics">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-mathematics">4. Mathematics &amp; Statistics</h3>
+          <span class="category-badge">3 Tools</span>
+        </div>
+        <p class="category-description">
+          Symbolic algebra systems, numerical simulation platforms, and statistical programming environments
+          supporting higher mathematics, control engineering, econometrics, and academic data modeling.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- 18. SageMath -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Sage-logo-2018.svg" alt="SageMath official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>SageMath</h4>
+            <p class="card-subtitle">Computer Algebra System</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win (WSL2)</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~6.0+ GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v3</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-sagemath" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/8n2f6pvyb5M?si=-00DNdEsbPPaZlTz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.sagemath.org/download.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 19. Scilab -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Scilab_logo.png" alt="Scilab official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Scilab</h4>
+            <p class="card-subtitle">Numerical Computation</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~500–800 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-scilab" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/FDGPk5Y2ZJE?si=smZCfJBc0jFBeda3" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.scilab.org/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 20. R Programming -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/R_logo.svg" alt="R Programming official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>R Programming</h4>
+            <p class="card-subtitle">Statistical Computing</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~200–400 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2/v3</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-rprog" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/mxNrU902uyc?si=CVbUsCWOd_T6_33H" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://cran.r-project.org/bin/windows/base/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Category 5: Graphics, Publishing & Media (4)
+         ================================================================ -->
+    <section id="cat-graphics" class="category-section" aria-labelledby="heading-graphics">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-graphics">5. Graphics, Publishing &amp; Media</h3>
+          <span class="category-badge">4 Tools</span>
+        </div>
+        <p class="category-description">
+          Vector illustration tools, raster photo editors, desktop publishing software, and universal media
+          players suited for technical diagrams, print-ready publications, digital artwork, and multimedia
+          playback.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- 21. Inkscape -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg" alt="Inkscape official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Inkscape</h4>
+            <p class="card-subtitle">Vector Graphics Editor</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~350–600 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2+</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-inkscape" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/XggJ2ssoRGY?si=LApUuwrilOD-pvqE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://inkscape.org/release/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 22. GIMP -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" alt="GIMP official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>GIMP</h4>
+            <p class="card-subtitle">Raster Image Editor</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~600 MB–1.0 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v3</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-gimp" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/flb13s69LFQ?si=2RjGYsdaa3hIuwUy" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.gimp.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 23. Scribus -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/85/Scribus_logo.svg" alt="Scribus official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Scribus</h4>
+            <p class="card-subtitle">Desktop Publishing</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~200–350 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2+</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-scribus" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/4qL0uNxiB7k?si=GJ1YFUqTxUh9Nz8U" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.scribus.net/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 24. VLC Media Player -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/e/e6/VLC_Icon.svg" alt="VLC Media Player official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>VLC Media Player</h4>
+            <p class="card-subtitle">Multimedia Player</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~120–180 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">GPL v2+</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-vlc" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/Xz_EDMPeSSQ?si=cXYUljKJ3oMtPLwt" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.videolan.org/vlc/download-windows.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Category 6: Office, Research & Documents (4)
+         ================================================================ -->
+    <section id="cat-productivity" class="category-section" aria-labelledby="heading-productivity">
+      <div class="category-header">
+        <div class="category-title-row">
+          <h3 id="heading-productivity">6. Office, Research &amp; Documents</h3>
+          <span class="category-badge">4 Tools</span>
+        </div>
+        <p class="category-description">
+          Full office productivity suites, academic typesetting systems, bibliographic reference managers, and
+          PDF reading tools for preparing reports, dissertations, presentations, and technical documentation.
+        </p>
+      </div>
+
+      <div class="card-grid">
+        <!-- 25. LibreOffice -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c0/LibreOffice_logo.svg" alt="LibreOffice official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>LibreOffice</h4>
+            <p class="card-subtitle">Office Productivity Suite</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~500 MB–1.5 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">MPL 2.0</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-libreoffice" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/tlBpxbTb6DA?si=gD2Laz3IhzUMvBK-" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 26. LaTeX -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="LaTeX official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>LaTeX</h4>
+            <p class="card-subtitle">Typesetting System (MiKTeX)</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~200 MB–5.0 GB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">LPPL</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-latex" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/5LJuYcIpQNY?si=yfl5qX7EDNNAPWca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://miktex.org/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 27. Zotero -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/7/74/Zotero_logo.svg" alt="Zotero official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Zotero</h4>
+            <p class="card-subtitle">Reference Manager</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~200–350 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">AGPL v3</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-zotero" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/A1czTNH6ro8?si=V2ryaHStrJRgTYBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.zotero.org/download/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+
+        <!-- 28. Foxit PDF Reader -->
+        <article class="software-card">
+          <div class="card-logo-wrap">
+            <img class="card-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Foxit_logo.png" alt="Foxit PDF Reader official logo" loading="lazy">
+          </div>
+          <div class="card-heading">
+            <h4>Foxit PDF Reader</h4>
+            <p class="card-subtitle">PDF Viewer &amp; Annotator</p>
+          </div>
+          <div class="specs-columns" aria-label="Windows specifications">
+            <div class="spec-col">
+              <span class="spec-label">Platform</span>
+              <span class="spec-value">Win 10/11</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">Win Storage</span>
+              <span class="spec-value">~400–800 MB</span>
+            </div>
+            <div class="spec-col">
+              <span class="spec-label">License</span>
+              <span class="spec-value">Freeware*</span>
+            </div>
+          </div>
+          <div class="card-actions">
+            <a href="#modal-foxit" class="btn btn-primary">Description</a>
+            <a href="https://youtu.be/r3sadkD8taQ?si=orfrUec_aixoMvwZ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Videos</a>
+            <a href="https://www.foxit.com/pdf-reader/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="storage-note" aria-label="Windows storage estimate notes">
+      <p>
+        <strong>Windows Storage &amp; License Notes:</strong> Displayed disk sizes reflect typical installed footprints
+        on a Windows 10/11 laptop and may vary depending on optional libraries, virtual environments, or package caches.
+        *VHDL storage reflects a typical open-source simulator toolchain such as GHDL or NVC. *Linux storage ranges
+        from a minimal WSL2 image (~2 GB) to a full desktop VM (~25 GB). *Foxit PDF Reader is proprietary freeware
+        rather than OSI-approved open source, retained here as part of the requested catalogue.
+      </p>
+    </aside>
+  </main>
+
+  <!-- ==================================================================
+       Pure-CSS Description Modals (28 Total — :target, Zero JavaScript)
+       ================================================================== -->
+
+  <div id="modal-kicad" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-kicad">
+    <a href="#cat-electronics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Electronics, EDA &amp; Embedded Systems</p>
+          <h3 id="title-kicad">KiCad</h3>
+        </div>
+        <a href="#cat-electronics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>KiCad is a professional, cross-platform electronic design automation (EDA) suite for creating electronic schematics and multi-layer printed circuit boards (PCBs). It includes integrated schematic capture, PCB layout, a 3D board viewer, Gerber generation, and integrated ngspice simulation support.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~2.0–6.0 GB (full libraries)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v3+</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Schematics &amp; PCB Layout</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/A1czTNH6ro8?si=V2ryaHStrJRgTYBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.kicad.org/download/windows/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-electronics" class="btn btn-primary">Close</a>
+      </div>
     </div>
+  </div>
 
-</section>
+  <div id="modal-ngspice" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-ngspice">
+    <a href="#cat-electronics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Electronics, EDA &amp; Embedded Systems</p>
+          <h3 id="title-ngspice">NGspice</h3>
+        </div>
+        <a href="#cat-electronics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>NGspice is an open-source mixed-level and mixed-signal electronic circuit simulator based on Berkeley SPICE3f5, Cider1b1, and XSPICE. It supports DC, AC, transient, noise, and parametric analyses and integrates seamlessly with KiCad and eSim for circuit verification.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~40–100 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">BSD 3-Clause</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Analog &amp; Mixed-Signal Simulation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/r1kxtr-Jq9g?si=ytlv6VIBJ7PUIVNk" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://ngspice.sourceforge.io/download.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-electronics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
 
-</main>
+  <div id="modal-vhdl" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-vhdl">
+    <a href="#cat-electronics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Electronics, EDA &amp; Embedded Systems</p>
+          <h3 id="title-vhdl">VHDL</h3>
+        </div>
+        <a href="#cat-electronics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>VHDL (VHSIC Hardware Description Language, standardized as IEEE 1076) is used to model, simulate, and synthesize digital electronic systems such as FPGAs and ASICs. On Windows, VHDL source code is commonly compiled and tested using open-source simulators such as NVC or GHDL alongside GTKWave.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~50–150 MB (simulator toolchain)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (via NVC / GHDL)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Standard</span><span class="spec-value">IEEE 1076</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">FPGA &amp; Digital Logic Modeling</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/H2GyAIYwZbw?si=DnF56Lqxr8JsdfTY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://github.com/nickg/nvc/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-electronics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
 
-<footer>
-    <p>Open Source & Software Repository Club</p>
-    <p>Learn • Share • Build Together</p>
-</footer>
+  <div id="modal-ghdl" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-ghdl">
+    <a href="#cat-electronics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Electronics, EDA &amp; Embedded Systems</p>
+          <h3 id="title-ghdl">GHDL</h3>
+        </div>
+        <a href="#cat-electronics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>GHDL is an open-source analyzer, compiler, and simulator for VHDL. It supports major IEEE VHDL standards and can elaborate, simulate, export waveform files for GTKWave, and integrate with Yosys for FPGA synthesis workflows.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~120–300 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (MSYS2 / ZIP)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2+</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">VHDL Compilation &amp; Simulation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/DF2nm_O0KW4?si=Km3OYH7ZmMha2oOm" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://github.com/ghdl/ghdl/releases" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-electronics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-sdcc" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-sdcc">
+    <a href="#cat-electronics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Electronics, EDA &amp; Embedded Systems</p>
+          <h3 id="title-sdcc">SDCC</h3>
+        </div>
+        <a href="#cat-electronics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>SDCC (Small Device C Compiler) is a retargetable, optimizing standard C compiler suite built for 8-bit microcontrollers such as Intel 8051, Z80, STM8, PIC, and MOS 6502 families. It includes a compiler, assembler, linker, simulator, and standard runtime libraries.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~90–150 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Embedded C Firmware Compilation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/JJcnARsFnsE?si=96IDd6ivwHA_F1u2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://sourceforge.net/projects/sdcc/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-electronics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-python" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-python">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-python">Python</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Python is a widely adopted, high-level general-purpose programming language known for its clear syntax and extensive standard library. It powers web backends, automation scripts, embedded tooling, data science, artificial intelligence, and academic instruction.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~100–250 MB (base install)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">PSF License</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">General-Purpose &amp; Scientific Coding</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/HiWRkyUOogU?si=RNLYTInjMI_r6w4Q" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.python.org/downloads/windows/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-vscode" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-vscode">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-vscode">Visual Studio Code (VS Code)</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Visual Studio Code is a lightweight yet extensible source code editor built on the open-source Code-OSS core. It provides built-in Git integration, debugging, an integrated terminal, IntelliSense, and a rich extension marketplace for HTML, CSS, Python, C/C++, Java, VHDL, and more.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~350–500 MB (+ extensions)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">MIT (Core) / Microsoft EULA</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Multi-Language Code Editing</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/h6fsKGBx4Es?si=gHA3ylpFDqo7Iocn" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://code.visualstudio.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-notepadpp" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-notepadpp">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-notepadpp">Notepad++</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Notepad++ is a fast, native Windows source code and text editor built in C++ using Scintilla. It features syntax highlighting for dozens of languages, regular expression search-and-replace, tabbed multi-file editing, macro recording, and a plugin manager with minimal memory overhead.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~15–25 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v3</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Fast Text &amp; Script Editing</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/52uXfu976cY?si=wzffnCsT8HmrRGjB" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://notepad-plus-plus.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-eclipse" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-eclipse">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-eclipse">Eclipse IDE</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Eclipse is a mature, modular integrated development environment maintained by the Eclipse Foundation. Renowned for Java enterprise and desktop development, it also supports C/C++, PHP, embedded ARM/RISC-V toolchains, and modeling frameworks through its plug-in architecture.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~500 MB–1.2 GB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">Eclipse Public License 2.0</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Java, C/C++ &amp; Enterprise IDEs</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/Xy7OrwaHvRQ?si=1M7Ar0eIqfFs-ewZ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.eclipse.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-netbeans" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-netbeans">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-netbeans">Apache NetBeans</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Apache NetBeans is an open-source IDE maintained by the Apache Software Foundation for developing Java, Jakarta EE, PHP, HTML5/JavaScript, and C/C++ applications. It includes project templates, Maven/Gradle integration, refactoring tools, a visual GUI builder, and integrated profiling.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~600 MB–1.0 GB (incl. JDK)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">Apache License 2.0</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Java &amp; Web Application IDE</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/lmmHOPQpLK0?si=xrcM36xrDA9HwzQN" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://netbeans.apache.org/front/main/download/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-linux" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-linux">
+    <a href="#cat-programming" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Programming, IDEs &amp; Systems</p>
+          <h3 id="title-linux">Linux</h3>
+        </div>
+        <a href="#cat-programming" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Linux is a free, open-source operating system kernel paired with GNU utilities and distributions such as Ubuntu, Fedora, and Debian. On Windows laptops, Linux is widely run via Windows Subsystem for Linux (WSL2), virtual machines (VirtualBox), or dual-boot installations for software development and servers.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~2 GB (WSL2) / ~25 GB (VM)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">WSL2, VM, or Dual-Boot</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Operating System &amp; Dev Shell</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/F8ngtWC0wbg?si=BXbc7ttu0DdFjQBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://ubuntu.com/download/desktop" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-programming" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-jupyter" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-jupyter">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-jupyter">Jupyter</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Project Jupyter provides browser-based interactive computing environments (JupyterLab and Jupyter Notebook) combining executable code, equations, visualizations, and narrative Markdown in a single reproducible document across Python, R, Julia, and other languages.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~200–450 MB (via pip)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (Python)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">BSD 3-Clause</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Interactive Data Notebooks</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/8YGPfGDYAgI?si=RI1vXJHlFnOwi2nY" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://jupyter.org/install" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-anaconda" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-anaconda">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-anaconda">Anaconda Distribution</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Anaconda is a Python and R distribution for data science and machine learning that bundles the Conda package/environment manager, Anaconda Navigator, Spyder, JupyterLab, and hundreds of pre-built scientific packages to simplify dependency management on Windows.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~5.0–9.7 GB (full suite)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">BSD 3-Clause (Conda)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Environments &amp; Data Science</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/ISUWHbjn0Lg?si=ZVO_qYxemGAQnF7n" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.anaconda.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-opencv" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-opencv">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-opencv">OpenCV</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>OpenCV (Open Source Computer Vision Library) provides optimized algorithms for real-time image processing, video analysis, object detection, camera calibration, and machine learning vision pipelines with interfaces for Python, C++, and Java.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~120 MB (pip) / ~500 MB (SDK)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">Apache License 2.0</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Computer Vision &amp; Image Processing</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/j3V17t0a0fw?si=eswlFOQUe345nCuz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://opencv.org/releases/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-numpy" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-numpy">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-numpy">NumPy</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>NumPy is the foundational package for numerical computing in Python. It provides fast N-dimensional array objects, broadcasting, linear algebra, Fourier transforms, and random number routines backed by compiled C and Fortran libraries.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~40–65 MB (Python package)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (Python)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">BSD 3-Clause</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Matrix &amp; Array Computation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/6kW7cuncesI?si=lEuwyGzaF_y2aOrV" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://numpy.org/install/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-scipy" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-scipy">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-scipy">SciPy</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>SciPy builds directly on NumPy to provide tested algorithms for optimization, numerical integration, interpolation, eigenvalue problems, differential equations, signal processing, sparse matrices, and statistical distributions.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~110–150 MB (Python package)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (Python)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">BSD 3-Clause</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Optimization &amp; Signal Processing</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/7BRoM0Geeq0?si=4mp4qYz4zCJMWUfv" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://scipy.org/install/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-matplotlib" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-matplotlib">
+    <a href="#cat-datascience" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Data Science, AI &amp; Computing</p>
+          <h3 id="title-matplotlib">Matplotlib</h3>
+        </div>
+        <a href="#cat-datascience" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Matplotlib is Python's comprehensive plotting library for producing static, animated, and interactive 2D/3D visualizations. It exports publication-grade figures in SVG, PDF, PNG, and EPS formats for scientific papers and technical reports.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~30–60 MB (Python package)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (Python)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">PSF-based</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Publication Charts &amp; Plots</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/JqTjyPhRHMw?si=eN3V9-JjuJSMm9F2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://matplotlib.org/stable/install/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-datascience" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-sagemath" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-sagemath">
+    <a href="#cat-mathematics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Mathematics &amp; Statistics</p>
+          <h3 id="title-sagemath">SageMath</h3>
+        </div>
+        <a href="#cat-mathematics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>SageMath is an open-source mathematics software system unifying over 100 packages (including NumPy, SciPy, SymPy, Maxima, GAP, and R) under a Python-based interface covering algebra, calculus, number theory, cryptography, and combinatorics. On Windows it is officially run via WSL2.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~6.0+ GB (via WSL2)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (WSL2)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v3</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Symbolic &amp; Pure Mathematics</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/8n2f6pvyb5M?si=-00DNdEsbPPaZlTz" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.sagemath.org/download.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-mathematics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-scilab" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-scilab">
+    <a href="#cat-mathematics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Mathematics &amp; Statistics</p>
+          <h3 id="title-scilab">Scilab</h3>
+        </div>
+        <a href="#cat-mathematics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Scilab is an open-source numerical computation environment often used as an alternative to MATLAB for engineering and scientific analysis. It features high-level matrix programming, 2D/3D plotting, signal processing, optimization, and Xcos block-diagram system simulation.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~500–800 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Numerical &amp; Control Simulation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/FDGPk5Y2ZJE?si=smZCfJBc0jFBeda3" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.scilab.org/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-mathematics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-rprog" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-rprog">
+    <a href="#cat-mathematics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Mathematics &amp; Statistics</p>
+          <h3 id="title-rprog">R Programming</h3>
+        </div>
+        <a href="#cat-mathematics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>R is a specialized programming language and software environment for statistical computing, hypothesis testing, time-series analysis, bioinformatics, and high-quality graphical reporting. It is supported by the vast CRAN repository of peer-contributed packages.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~200–400 MB (base R)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2 / v3</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Statistical Modeling &amp; Graphics</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/mxNrU902uyc?si=CVbUsCWOd_T6_33H" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://cran.r-project.org/bin/windows/base/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-mathematics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-inkscape" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-inkscape">
+    <a href="#cat-graphics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Graphics, Publishing &amp; Media</p>
+          <h3 id="title-inkscape">Inkscape</h3>
+        </div>
+        <a href="#cat-graphics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Inkscape is a professional open-source vector graphics editor built natively around the W3C SVG standard. It is widely used for creating scalable technical diagrams, block schematics, icons, academic figures, flowcharts, and print-ready illustrations.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~350–600 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2+</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">SVG Diagrams &amp; Illustration</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/XggJ2ssoRGY?si=LApUuwrilOD-pvqE" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://inkscape.org/release/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-graphics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-gimp" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-gimp">
+    <a href="#cat-graphics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Graphics, Publishing &amp; Media</p>
+          <h3 id="title-gimp">GIMP</h3>
+        </div>
+        <a href="#cat-graphics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>GIMP (GNU Image Manipulation Program) is a feature-rich raster graphics editor for photo retouching, image composition, color grading, and bitmap authoring. It supports layers, masks, custom brushes, Python/Script-Fu automation, and common print/web file formats.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~600 MB–1.0 GB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v3</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Photo Editing &amp; Raster Graphics</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/flb13s69LFQ?si=2RjGYsdaa3hIuwUy" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.gimp.org/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-graphics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-scribus" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-scribus">
+    <a href="#cat-graphics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Graphics, Publishing &amp; Media</p>
+          <h3 id="title-scribus">Scribus</h3>
+        </div>
+        <a href="#cat-graphics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Scribus is an open-source desktop publishing (DTP) application designed for professional page layout. It supports CMYK color separation, ICC color management, interactive PDF forms, master pages, and precise typography for journals, brochures, and manuals.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~200–350 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2+</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Print Layout &amp; Publishing</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/4qL0uNxiB7k?si=GJ1YFUqTxUh9Nz8U" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.scribus.net/downloads/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-graphics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-vlc" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-vlc">
+    <a href="#cat-graphics" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Graphics, Publishing &amp; Media</p>
+          <h3 id="title-vlc">VLC Media Player</h3>
+        </div>
+        <a href="#cat-graphics" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>VLC Media Player, developed by VideoLAN, is a portable, ad-free multimedia player and streaming framework capable of playing nearly all audio and video codecs, optical discs, and network streams without requiring external codec packs.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~120–180 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU GPL v2+</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Audio/Video Playback &amp; Streams</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/Xz_EDMPeSSQ?si=cXYUljKJ3oMtPLwt" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.videolan.org/vlc/download-windows.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-graphics" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-libreoffice" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-libreoffice">
+    <a href="#cat-productivity" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Office, Research &amp; Documents</p>
+          <h3 id="title-libreoffice">LibreOffice</h3>
+        </div>
+        <a href="#cat-productivity" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>LibreOffice is a complete open-source office suite from The Document Foundation. It includes Writer (word processing), Calc (spreadsheets), Impress (presentations), Draw (vector diagrams), Math (formula editor), and Base (databases) with strong OpenDocument and Microsoft Office compatibility.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~500 MB–1.5 GB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">Mozilla Public License 2.0</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Documents, Sheets &amp; Slides</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/tlBpxbTb6DA?si=gD2Laz3IhzUMvBK-" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.libreoffice.org/download/download-libreoffice/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-productivity" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-latex" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-latex">
+    <a href="#cat-productivity" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Office, Research &amp; Documents</p>
+          <h3 id="title-latex">LaTeX (MiKTeX)</h3>
+        </div>
+        <a href="#cat-productivity" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>LaTeX is a high-quality document preparation and typesetting system standard in academia, engineering, and scientific publishing. On Windows, MiKTeX installs a lightweight core (~200 MB) and downloads additional macro packages on demand, up to ~5 GB for a full distribution.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~200 MB (basic) – 5.0 GB (full)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">LPPL</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Academic Papers &amp; Theses</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/5LJuYcIpQNY?si=yfl5qX7EDNNAPWca" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://miktex.org/download" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-productivity" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-zotero" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-zotero">
+    <a href="#cat-productivity" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Office, Research &amp; Documents</p>
+          <h3 id="title-zotero">Zotero</h3>
+        </div>
+        <a href="#cat-productivity" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Zotero is a free, open-source reference manager that helps researchers collect, organize, annotate, cite, and share bibliographic sources. It integrates with LibreOffice, Microsoft Word, Google Docs, and web browsers to generate IEEE, APA, MLA, and BibTeX citations automatically.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~200–350 MB (+ PDF library)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">GNU AGPL v3</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">Citations &amp; Research Libraries</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/A1czTNH6ro8?si=V2ryaHStrJRgTYBH" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.zotero.org/download/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-productivity" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-foxit" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="title-foxit">
+    <a href="#cat-productivity" class="modal-backdrop-link" aria-label="Close modal"></a>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker">Office, Research &amp; Documents</p>
+          <h3 id="title-foxit">Foxit PDF Reader</h3>
+        </div>
+        <a href="#cat-productivity" class="modal-close" aria-label="Close description">&times;</a>
+      </div>
+      <div class="modal-body">
+        <p>Foxit PDF Reader is a widely used cross-platform PDF viewer offering fast rendering, form filling, digital signatures, highlighting, commenting, and annotation tools. Note: Foxit PDF Reader is freeware (proprietary license), not OSI-approved open source, and is included here as requested.</p>
+        <div class="modal-specs">
+          <div class="modal-spec-box"><span class="spec-label">Windows Storage</span><span class="spec-value">~400–800 MB</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Platform</span><span class="spec-value">Windows 10 / 11 (64-bit)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">License</span><span class="spec-value">Freeware (Proprietary)</span></div>
+          <div class="modal-spec-box"><span class="spec-label">Primary Use</span><span class="spec-value">PDF Reading &amp; Annotation</span></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://youtu.be/r3sadkD8taQ?si=orfrUec_aixoMvwZ" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Watch Video</a>
+        <a href="https://www.foxit.com/pdf-reader/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Official Download</a>
+        <a href="#cat-productivity" class="btn btn-primary">Close</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; 2026 Open Source Software Directory &bull; Built strictly with semantic HTML5 &amp; CSS3 (no JavaScript).</p>
+      <div class="footer-links">
+        <a href="#top">Back to Top</a>
+        <a href="#categories">Categories</a>
+        <a href="#catalog">Directory</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>
