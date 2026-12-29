@@ -25,14 +25,14 @@
       </a>
 
       <form class="search-form" action="#catalog" method="get" role="search" aria-label="Search open source and software repository">
-        <label for="directory-search" class="sr-only">Search software name or category</label>
+        <label for="directory-search" class="sr-only">Search software name, paid software alternative, or category</label>
         <input
           id="directory-search"
           name="q"
           type="search"
           class="search-input"
           list="directory-suggestions"
-          placeholder="Search software, category, or license..."
+          placeholder="Search software, paid alternative, category, or license..."
           autocomplete="off"
         >
         <datalist id="directory-suggestions">
@@ -70,6 +70,26 @@
           <option value="Mathematics"></option>
           <option value="Graphics"></option>
           <option value="Office"></option>
+          <option value="Photoshop"></option>
+          <option value="Microsoft Office"></option>
+          <option value="MATLAB"></option>
+          <option value="Adobe Illustrator"></option>
+          <option value="Adobe InDesign"></option>
+          <option value="Adobe Acrobat Pro"></option>
+          <option value="EndNote"></option>
+          <option value="SPSS"></option>
+          <option value="Altium Designer"></option>
+          <option value="PSpice"></option>
+          <option value="Keil µVision"></option>
+          <option value="ModelSim"></option>
+          <option value="IntelliJ IDEA"></option>
+          <option value="Mathematica"></option>
+          <option value="Windows 11"></option>
+          <option value="Sublime Text"></option>
+          <option value="CorelDRAW"></option>
+          <option value="Tableau"></option>
+          <option value="HALCON"></option>
+          <option value="Databricks"></option>
         </datalist>
         <button type="submit" class="search-button">Search</button>
       </form>
@@ -180,6 +200,31 @@
       <p>3 cards per row &bull; Click Description, Videos, or Download on any card.</p>
     </div>
 
+    <section class="alternatives-panel" aria-labelledby="heading-alternatives">
+      <div class="alternatives-head">
+        <h3 id="heading-alternatives">Search Paid Software, Find Open-Source Alternatives</h3>
+        <p>Type any paid or proprietary software name into the search bar (e.g., Photoshop, Microsoft Office, MATLAB) to see its open-source alternatives, or click a popular match below.</p>
+      </div>
+      <div class="alternatives-chips" role="group" aria-label="Popular paid software alternatives">
+        <button type="button" class="alt-chip" data-query="Adobe Photoshop"><span class="alt-paid">Adobe Photoshop</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">GIMP</span></button>
+        <button type="button" class="alt-chip" data-query="Microsoft Office"><span class="alt-paid">Microsoft Office</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">LibreOffice</span></button>
+        <button type="button" class="alt-chip" data-query="MATLAB"><span class="alt-paid">MATLAB</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Scilab</span></button>
+        <button type="button" class="alt-chip" data-query="Adobe Illustrator"><span class="alt-paid">Adobe Illustrator</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Inkscape</span></button>
+        <button type="button" class="alt-chip" data-query="Adobe InDesign"><span class="alt-paid">Adobe InDesign</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Scribus</span></button>
+        <button type="button" class="alt-chip" data-query="Adobe Acrobat Pro"><span class="alt-paid">Adobe Acrobat Pro</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Foxit PDF Reader</span></button>
+        <button type="button" class="alt-chip" data-query="EndNote"><span class="alt-paid">EndNote</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Zotero</span></button>
+        <button type="button" class="alt-chip" data-query="SPSS"><span class="alt-paid">SPSS</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">R Programming</span></button>
+        <button type="button" class="alt-chip" data-query="Altium Designer"><span class="alt-paid">Altium Designer</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">KiCad</span></button>
+        <button type="button" class="alt-chip" data-query="PSpice"><span class="alt-paid">PSpice</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">NGspice</span></button>
+        <button type="button" class="alt-chip" data-query="Keil µVision"><span class="alt-paid">Keil µVision</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">SDCC</span></button>
+        <button type="button" class="alt-chip" data-query="ModelSim"><span class="alt-paid">ModelSim</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">GHDL</span></button>
+        <button type="button" class="alt-chip" data-query="IntelliJ IDEA"><span class="alt-paid">IntelliJ IDEA</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Eclipse</span></button>
+        <button type="button" class="alt-chip" data-query="Mathematica"><span class="alt-paid">Mathematica</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">SageMath</span></button>
+        <button type="button" class="alt-chip" data-query="Windows 11"><span class="alt-paid">Windows 11</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">Linux</span></button>
+        <button type="button" class="alt-chip" data-query="Sublime Text"><span class="alt-paid">Sublime Text</span><span class="alt-arrow" aria-hidden="true">&rarr;</span><span class="alt-free">VS Code</span></button>
+      </div>
+    </section>
+
     <div id="search-status" class="search-status is-hidden" role="status" aria-live="polite">
       <p id="search-status-text"></p>
       <button type="button" id="clear-search-btn" class="btn btn-outline">Clear Search</button>
@@ -187,7 +232,7 @@
 
     <div id="no-results" class="no-results is-hidden">
       <h3>No matching software found</h3>
-      <p id="no-results-text">Try searching by software name (e.g., KiCad, Python, GIMP), category, or license.</p>
+      <p id="no-results-text">Try searching by software name (e.g., KiCad, Python, GIMP) or by a paid software you want an alternative for (e.g., Photoshop, Microsoft Office, MATLAB).</p>
       <button type="button" id="reset-search-btn" class="btn btn-primary">Show All 28 Tools</button>
     </div>
 
@@ -209,7 +254,7 @@
 
       <div class="card-grid">
         <!-- 1. KiCad -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Altium Designer, Altium, Eagle, Autodesk Eagle, EAGLE PCB, Proteus, OrCAD, OrCAD Capture, Cadence Allegro, Allegro, Mentor Xpedition, Xpedition, AutoCAD, AutoCAD Electrical, DipTrace, EasyEDA Pro">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/5/59/KiCad-Logo.svg" alt="KiCad official logo" loading="lazy">
           </div>
@@ -239,7 +284,7 @@
         </article>
 
         <!-- 2. NGspice -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="PSpice, OrCAD PSpice, LTspice, Multisim, TINA-TI, Micro-Cap, HSPICE, Cadence Spectre, Spectre, SIMetrix">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/a/ad/Ngspice_logo.jpg" alt="NGspice official logo" loading="lazy">
           </div>
@@ -269,7 +314,7 @@
         </article>
 
         <!-- 3. VHDL -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Vivado, Vivado Design Suite, Quartus, Quartus Prime, Intel Quartus Prime, ISE, Xilinx ISE">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://www.svgrepo.com/show/374164/vhdl.svg" alt="VHDL language icon" loading="lazy">
           </div>
@@ -299,7 +344,7 @@
         </article>
 
         <!-- 4. GHDL -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="ModelSim, ModelSim SE, QuestaSim, Questa, Riviera-PRO, Active-HDL, Aldec, Incisive, Xcelium">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/ae/Ghdl_logo_github.png" alt="GHDL official logo" loading="lazy">
           </div>
@@ -329,7 +374,7 @@
         </article>
 
         <!-- 5. SDCC -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Keil, Keil uVision, Keil µVision, Keil C51, IAR Embedded Workbench, IAR, MPLAB XC8, MPLAB XC16, Raisonance, Cosmic C">
           <div class="card-logo-wrap">
             <svg class="card-logo-svg" viewBox="0 0 236 64" role="img" aria-label="SDCC Small Device C Compiler emblem">
               <rect x="2" y="2" width="232" height="60" rx="6" fill="#162b4d" stroke="#294c7a" stroke-width="2" />
@@ -385,7 +430,7 @@
 
       <div class="card-grid">
         <!-- 6. Python -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="MATLAB, Mathematica, Wolfram Language, LabVIEW">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python official logo" loading="lazy">
           </div>
@@ -415,7 +460,7 @@
         </article>
 
         <!-- 7. VS Code -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Sublime Text, Sublime, PyCharm, IntelliJ IDEA, WebStorm, PhpStorm, Dreamweaver, Adobe Dreamweaver, Microsoft Visual Studio, Visual Studio, UltraEdit, BBEdit">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Visual Studio Code official logo" loading="lazy">
           </div>
@@ -445,7 +490,7 @@
         </article>
 
         <!-- 8. Notepad++ -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Sublime Text, Sublime, UltraEdit, BBEdit, EditPlus, TextPad">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notepadplusplus/notepadplusplus-original.svg" alt="Notepad++ official logo" loading="lazy">
           </div>
@@ -475,7 +520,7 @@
         </article>
 
         <!-- 9. Eclipse -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="IntelliJ IDEA, IntelliJ IDEA Ultimate, IntelliJ, MyEclipse, JBuilder, JCreator, JDeveloper">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/eclipse/eclipse-original.svg" alt="Eclipse IDE official logo" loading="lazy">
           </div>
@@ -505,7 +550,7 @@
         </article>
 
         <!-- 10. Apache NetBeans -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="IntelliJ IDEA, IntelliJ IDEA Ultimate, IntelliJ, JDeveloper, JCreator, MyEclipse">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netbeans/netbeans-original.svg" alt="Apache NetBeans official logo" loading="lazy">
           </div>
@@ -535,7 +580,7 @@
         </article>
 
         <!-- 11. Linux -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Windows, Windows 10, Windows 11, Microsoft Windows, macOS, Red Hat Enterprise Linux, RHEL, SUSE Linux Enterprise">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux official Tux mascot logo" loading="lazy">
           </div>
@@ -584,7 +629,7 @@
 
       <div class="card-grid">
         <!-- 12. Jupyter -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Databricks, Databricks Notebooks, Deepnote, Domino Data Lab, Dataiku, Kaggle Notebooks, Amazon SageMaker, SageMaker">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/38/Jupyter_logo.svg" alt="Project Jupyter official logo" loading="lazy">
           </div>
@@ -614,7 +659,7 @@
         </article>
 
         <!-- 13. Anaconda -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Enthought Canopy, Canopy, ActiveState, ActiveState Platform, ActivePython">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" alt="Anaconda official logo" loading="lazy">
           </div>
@@ -644,7 +689,7 @@
         </article>
 
         <!-- 14. OpenCV -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="HALCON, MVTec HALCON, Cognex VisionPro, VisionPro, Matrox Imaging Library, Matrox MIL, MATLAB Computer Vision Toolbox, MATLAB Image Processing Toolbox">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" alt="OpenCV official logo" loading="lazy">
           </div>
@@ -674,7 +719,7 @@
         </article>
 
         <!-- 15. NumPy -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="MATLAB, IDL">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/31/NumPy_logo_2020.svg" alt="NumPy official logo" loading="lazy">
           </div>
@@ -704,7 +749,7 @@
         </article>
 
         <!-- 16. SciPy -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="MATLAB, MATLAB Optimization Toolbox">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/11/SCIPY_2.svg" alt="SciPy official logo" loading="lazy">
           </div>
@@ -734,7 +779,7 @@
         </article>
 
         <!-- 17. Matplotlib -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Origin, OriginLab, OriginPro, SigmaPlot, Tableau, Power BI, Grapher, MATLAB">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib official logo" loading="lazy">
           </div>
@@ -782,7 +827,7 @@
 
       <div class="card-grid">
         <!-- 18. SageMath -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Mathematica, Wolfram Mathematica, Wolfram, Wolfram Alpha, WolframAlpha, Maple, Magma, Derive, MATLAB, MATLAB Symbolic Math Toolbox">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/7/72/Sage-logo-2018.svg" alt="SageMath official logo" loading="lazy">
           </div>
@@ -812,7 +857,7 @@
         </article>
 
         <!-- 19. Scilab -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="MATLAB, Simulink, Mathcad, MatrixX">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Scilab_logo.png" alt="Scilab official logo" loading="lazy">
           </div>
@@ -842,7 +887,7 @@
         </article>
 
         <!-- 20. R Programming -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="SPSS, IBM SPSS, SAS, Stata, Minitab, JMP, S-PLUS, Statistica">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/R_logo.svg" alt="R Programming official logo" loading="lazy">
           </div>
@@ -891,7 +936,7 @@
 
       <div class="card-grid">
         <!-- 21. Inkscape -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Adobe Illustrator, Illustrator, CorelDRAW, Corel DRAW, Affinity Designer, Sketch, Adobe FreeHand, Xara Designer Pro">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Inkscape_Logo.svg" alt="Inkscape official logo" loading="lazy">
           </div>
@@ -921,7 +966,7 @@
         </article>
 
         <!-- 22. GIMP -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Adobe Photoshop, Photoshop, Affinity Photo, Corel PHOTO-PAINT, PaintShop Pro, ACDSee Photo Studio, Pixelmator">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gimp/gimp-original.svg" alt="GIMP official logo" loading="lazy">
           </div>
@@ -951,7 +996,7 @@
         </article>
 
         <!-- 23. Scribus -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Adobe InDesign, InDesign, Microsoft Publisher, Publisher, QuarkXPress, Affinity Publisher, PageMaker, Adobe PageMaker">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/85/Scribus_logo.svg" alt="Scribus official logo" loading="lazy">
           </div>
@@ -981,7 +1026,7 @@
         </article>
 
         <!-- 24. VLC Media Player -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="PowerDVD, CyberLink PowerDVD, WinDVD, Corel WinDVD, RealPlayer, RealPlayer Plus, QuickTime Pro, Winamp Pro, Winamp">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/e/e6/VLC_Icon.svg" alt="VLC Media Player official logo" loading="lazy">
           </div>
@@ -1029,7 +1074,7 @@
 
       <div class="card-grid">
         <!-- 25. LibreOffice -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Microsoft Office, MS Office, Office, Microsoft 365, Office 365, Microsoft Word, MS Word, Word, Microsoft Excel, MS Excel, Excel, Microsoft PowerPoint, MS PowerPoint, PowerPoint, Microsoft Access, MS Access, Access, WPS Office, WPS Office Premium, WPS, SoftMaker Office, WordPerfect, Corel WordPerfect, Google Workspace">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/c/c0/LibreOffice_logo.svg" alt="LibreOffice official logo" loading="lazy">
           </div>
@@ -1059,7 +1104,7 @@
         </article>
 
         <!-- 26. LaTeX -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="WinEdt, Texpad, Scientific Word, Scientific WorkPlace, MathType, FrameMaker, Adobe FrameMaker, BaKoMa TeX">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/9/92/LaTeX_logo.svg" alt="LaTeX official logo" loading="lazy">
           </div>
@@ -1089,7 +1134,7 @@
         </article>
 
         <!-- 27. Zotero -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="EndNote, EndNote 21, Citavi, RefWorks, Paperpile, ReadCube Papers, NoodleTools">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://upload.wikimedia.org/wikipedia/commons/7/74/Zotero_logo.svg" alt="Zotero official logo" loading="lazy">
           </div>
@@ -1119,7 +1164,7 @@
         </article>
 
         <!-- 28. Foxit PDF Reader -->
-        <article class="software-card">
+        <article class="software-card" data-alternatives="Adobe Acrobat, Adobe Acrobat Pro, Acrobat, Acrobat Pro, Acrobat Reader, Nitro PDF, Nitro PDF Pro, Kofax Power PDF">
           <div class="card-logo-wrap">
             <img class="card-logo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Foxit_logo.png" alt="Foxit PDF Reader official logo" loading="lazy">
           </div>
@@ -1968,9 +2013,12 @@
               if (modal) modalText = modal.textContent;
             }
           }
+          var altText = (card.getAttribute('data-alternatives') || '').toLowerCase();
+          var altEntries = altText ? altText.split(',').map(function (entry) { return entry.trim(); }) : [];
           return {
             el: card,
-            text: (card.textContent + ' ' + catText + ' ' + modalText).toLowerCase()
+            altEntries: altEntries,
+            text: (card.textContent + ' ' + catText + ' ' + modalText + ' ' + altText).toLowerCase()
           };
         });
 
@@ -1983,16 +2031,26 @@
       });
 
       function applyFilter(rawQuery, shouldScroll) {
-        var query = rawQuery.trim().toLowerCase();
-        var terms = query ? query.split(/\s+/) : [];
+        var query = rawQuery.trim().toLowerCase().replace(/\s+/g, ' ');
+        var terms = query ? query.split(' ') : [];
         var totalMatches = 0;
+
+        // Alternative mode: the full query exactly matches a paid/proprietary product
+        // listed in a card's data-alternatives (e.g., "Photoshop" or "Microsoft Office").
+        var altMode = query && indexedSections.some(function (sec) {
+          return sec.cards.some(function (item) {
+            return item.altEntries.indexOf(query) !== -1;
+          });
+        });
 
         indexedSections.forEach(function (sec) {
           var secMatches = 0;
           sec.cards.forEach(function (item) {
-            var matches = terms.every(function (term) {
-              return item.text.indexOf(term) !== -1;
-            });
+            var matches = altMode
+              ? item.altEntries.indexOf(query) !== -1
+              : terms.every(function (term) {
+                  return item.text.indexOf(term) !== -1;
+                });
             item.el.classList.toggle('is-hidden', !matches);
             if (matches) {
               secMatches += 1;
@@ -2017,11 +2075,16 @@
           return;
         }
 
-        statusText.textContent = 'Showing ' + totalMatches + (totalMatches === 1 ? ' matching tool' : ' matching tools') + ' for "' + rawQuery.trim() + '".';
+        var trimmedQuery = rawQuery.trim().replace(/\s+/g, ' ');
+        if (altMode) {
+          statusText.textContent = 'Showing ' + totalMatches + (totalMatches === 1 ? ' open-source alternative' : ' open-source alternatives') + ' for "' + trimmedQuery + '".';
+        } else {
+          statusText.textContent = 'Showing ' + totalMatches + (totalMatches === 1 ? ' matching tool' : ' matching tools') + ' for "' + trimmedQuery + '".';
+        }
         statusBox.classList.remove('is-hidden');
 
         if (totalMatches === 0) {
-          noResultsText.textContent = 'No software matched "' + rawQuery.trim() + '". Try searching by tool name (e.g., KiCad, Python, GIMP), category, or license.';
+          noResultsText.textContent = 'No software matched "' + trimmedQuery + '". Try searching by tool name (e.g., KiCad, Python, GIMP) or by a paid software you want an alternative for (e.g., Photoshop, Microsoft Office, MATLAB).';
           noResultsBox.classList.remove('is-hidden');
         } else {
           noResultsBox.classList.add('is-hidden');
@@ -2069,6 +2132,17 @@
 
       if (clearBtn) clearBtn.addEventListener('click', clearSearch);
       if (resetBtn) resetBtn.addEventListener('click', clearSearch);
+
+      // Popular paid-software shortcut chips: fill the search bar and show alternatives
+      var altChips = Array.prototype.slice.call(document.querySelectorAll('.alt-chip'));
+      altChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var altQuery = chip.getAttribute('data-query') || '';
+          input.value = altQuery;
+          applyFilter(altQuery, false);
+          keepDirectoryInView();
+        });
+      });
 
       // Support ?q=... URL parameter if submitted directly
       var params = new URLSearchParams(window.location.search);
