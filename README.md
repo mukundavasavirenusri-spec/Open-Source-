@@ -1,4 +1,4 @@
-# Open Source and Software Repository
+# Open Source & Software Repository
 
 A formal, institutional reference portal presenting **28 software tools** organized into **6 non-overlapping categories**, built with **HTML5 and CSS3** plus a minimal inline script strictly for live search filtering.
 
@@ -11,7 +11,7 @@ A formal, institutional reference portal presenting **28 software tools** organi
 ## Key Features
 
 - **Formal Official Styling:** Navy (`#162b4d`), muted slate (`#334155` / `#475569`), and neutral off-white (`#f4f6f8`) palette with no bright neon colors.
-- **Navigation Bar:** `Open Source and Software Repository` branding on the left corner, centered search bar with `Search` button and autocomplete suggestions, and quick section links on the right.
+- **Navigation Bar:** `Open Source & Software Repository` branding on the left corner, centered search bar with `Search` button and autocomplete suggestions, and quick section links on the right.
 - **Introductory Sections:** Includes **What is Open Source?** and **Why Do We Use Open Source Software?** (6 points arranged in a left-to-right 3×2 grid).
 - **Working Search Filter:** Typing in the search bar or clicking **Search** filters tools live by name, category, license, or description, displays the match count with a **Clear Search** button, hides empty categories, and shows a friendly empty state if nothing matches.
 - **Pure-CSS Description Modals:** Each card's **Description** button opens a pure-CSS `:target` modal dialog with backdrop dismiss.
