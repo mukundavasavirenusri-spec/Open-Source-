@@ -713,6 +713,29 @@ img {
 }
 
 /* ==========================================================================
+   Declaration Note
+   ========================================================================== */
+
+.declaration-note {
+  margin-top: 8px;
+  padding: 18px 22px;
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--navy-800);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.declaration-note strong {
+  color: var(--navy-950);
+}
+
+.declaration-note p {
+  margin: 0;
+}
+
+/* ==========================================================================
    Pure-CSS Description Modals (:target — Zero JavaScript)
    ========================================================================== */
 

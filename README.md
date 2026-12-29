@@ -15,6 +15,7 @@ A formal, institutional reference portal presenting **28 software tools** organi
 - **Introductory Sections:** Includes **What is Open Source?** and **Why Do We Use Open Source Software?** (6 points arranged in a left-to-right 3×2 grid).
 - **Working Search Filter:** Typing in the search bar or clicking **Search** filters tools live by name, category, license, or description, displays the match count with a **Clear Search** button, hides empty categories, and shows a friendly empty state if nothing matches.
 - **Pure-CSS Description Modals:** Each card's **Description** button opens a pure-CSS `:target` modal dialog with backdrop dismiss.
+- **Declaration:** A closing declaration notes that all software details, logos, download links, and video tutorial links were compiled from the respective official portals and publicly available sources for educational and reference purposes only, and that all trademarks belong to their respective owners.
 - **Deduplicated Categories:** Each category appears once with a concise description. The separate Software Repository section has been removed and all items are organized directly inside their matching categories under **Examples of Open Source**.
 - **Fritzing Removed:** Zero references to Fritzing anywhere in the project.
 - **3-Column Left-to-Right Layout:** Cards are arranged 3 per row with uniform logo boxes, left-to-right Windows specification columns (`Platform`, `Win Storage`, `License`), and 3 action buttons (`Description`, `Videos`, `Download`).
