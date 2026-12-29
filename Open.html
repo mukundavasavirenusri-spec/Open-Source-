@@ -2037,6 +2037,19 @@
         input.focus();
       }
 
+      function keepDirectoryInView() {
+        if (!catalog) return;
+        var pin = function () {
+          var top = catalog.getBoundingClientRect().top + window.pageYOffset - 84;
+          window.scrollTo({ top: top, behavior: 'instant' });
+        };
+        pin();
+        requestAnimationFrame(function () {
+          pin();
+          requestAnimationFrame(pin);
+        });
+      }
+
       form.addEventListener('submit', function (event) {
         event.preventDefault();
         applyFilter(input.value, true);
@@ -2044,6 +2057,7 @@
 
       input.addEventListener('input', function () {
         applyFilter(input.value, false);
+        keepDirectoryInView();
       });
 
       input.addEventListener('keydown', function (event) {
